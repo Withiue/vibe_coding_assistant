@@ -1,0 +1,43 @@
+Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+
+$ npm run dev
+
+> backend@1.0.0 dev
+> ts-node src/server.ts
+
+[dotenv@17.2.1] injecting env (1) from .env -- tip: ⚙️  load multiple .env files witth { path: ['.env.local', '.env'] }        
+Server is running on http://localhost:3001
+Error calling OpenAI API: AuthenticationError: 401 Incorrect API key provided: sk-proj-*******************************************************************************************************************************************************9PcA. You can find your API key at https://platform.openai.com/account/api-keys.
+    at Function.generate (C:\Users\SSAFY\Desktop\workspace\backend\node_modules\openai\src\core\error.ts:76:14)
+    at OpenAI.makeStatusError (C:\Users\SSAFY\Desktop\workspace\backend\node_modules\openai\src\client.ts:453:28)
+    at OpenAI.makeRequest (C:\Users\SSAFY\Desktop\workspace\backend\node_modules\openai\src\client.ts:676:24)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SSAFY\Desktop\workspace\backend\src\server.ts:30:22 {
+  status: 401,
+  headers: Headers {
+    date: 'Tue, 26 Aug 2025 08:34:49 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'content-length': '413',
+    connection: 'keep-alive',
+    vary: 'Origin',
+    'x-request-id': 'req_6f771146ee7a48cb80f2bff6fa0418d0',
+    'x-envoy-upstream-service-time': '30',
+    'cf-cache-status': 'DYNAMIC',
+    'set-cookie': '__cf_bm=QdIxufd9Yv2_Q37h0UwSjLBfJOQYxrjdut5MetKtj08-1756197289-1.0.1.1-6J2RZBw97C_YGmU1sQmEB0YUDUv820.Mp.zCZ28FNqJL7p3Ta7KUuhcL0cYXyWHru.OY3zBUYMJd_LzsMEJG9cdjXfgE1KqzCHvSHcGULoA; path=/; expires=Tue, 26-Aug-25 09:04:49 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None, _cfuvid=3J27PQJZCZeyiqSyzCZni03W2RogbMPZ6SVPldO4gYo-1756197289255-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None',
+    'strict-transport-security': 'max-age=31536000; includeSubDomains; preload',    
+    'x-content-type-options': 'nosniff',  
+    server: 'cloudflare',
+    'cf-ray': '9751fdff8e82d5ad-ICN',     
+    'alt-svc': 'h3=":443"; ma=86400'      
+  },
+  requestID: 'req_6f771146ee7a48cb80f2bff6fa0418d0',
+  error: {
+    message: 'Incorrect API key provided: sk-proj-*******************************************************************************************************************************************************9PcA. You can find your API key at https://platform.openai.com/account/api-keys.',
+    type: 'invalid_request_error',        
+    param: null,
+    code: 'invalid_api_key'
+  },
+  code: 'invalid_api_key',
+  param: null,
+  type: 'invalid_request_error'
+}
